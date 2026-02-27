@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Web Development Practical</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">King David <span>Academy</span></div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero-banner" id="heroBanner">
+      <div class="hero-content">
+        <span class="badge">Task 1 – HTML Structure</span>
+        <h1 id="mainTitle">My Web<br>Development<br>Practical</h1>
+        <p class="hero-sub">
+          Grade 11 Information Technology &nbsp;·&nbsp;
+          King David Academy &nbsp;·&nbsp; 2026
+        </p>
+        <div class="hero-btns" style="margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="contact.html" class="btn">📨 Contact Me</a>
+          <a href="#about" class="btn btn-outline">Learn More ↓</a>
+        </div>
+      </div>
+    </div>
+
+    <article id="about">
+      <section class="reveal">
+        <span class="badge">About</span>
+        <h2>Introducing Myself</h2>
+        <p>
+          My name is <span class="highlight">RUKUNDO Nziza Evan</span>, a BTEC G11 IT B student at King David
+          Academy. I am passionate about technology, problem-solving, and creating digital solutions
+          that make a difference. Outside of school I enjoy gaming, music production, and exploring
+          how software shapes the modern world.
+        </p>
+        <p>
+          I grew up surrounded by computers and always wondered how websites were built. From the
+          moment I wrote my first line of HTML, I knew web development was for me. I enjoy the
+          creative challenge of turning ideas into interactive experiences on screen.
+        </p>
+        <hr />
+        <p>
+          School: King David Academy<br />
+          Grade: BTEC G11 IT B<br />
+          Year: 2026
+        </p>
+      </section>
+    </article>
+
+    <div class="bg-strip bg-strip--code" id="listsStrip">
+      <div class="bg-strip-inner">
+        <section>
+          <span class="badge">Task 2 – Lists</span>
+          <h2>Favourite Websites &amp; Languages</h2>
+          <div class="grid-2 reveal-stagger">
+
+            <div class="card reveal">
+              <h3>🌐 Favourite Websites</h3>
+              <ul>
+                <li>GitHub – open-source code hub</li>
+                <li>MDN Web Docs – developer reference</li>
+                <li>Stack Overflow – Q&amp;A for developers</li>
+              </ul>
+            </div>
+
+            <div class="card reveal">
+              <h3>💻 Programming Languages</h3>
+              <ol>
+                <li>JavaScript</li>
+                <li>C++</li>
+                <li>HTML &amp; CSS</li>
+                <li>Java</li>
+                <li>Python</li>
+              </ol>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="bg-strip bg-strip--data" id="tableStrip">
+      <div class="bg-strip-inner">
+        <section>
+          <span class="badge">Task 2 – Table</span>
+          <h2>Subject Overview</h2>
+          <div class="reveal">
+            <table>
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>Teacher</th>
+                  <th>Marks</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Programming</td>
+                  <td>Cedrick.A</td>
+                  <td>100%</td>
+                </tr>
+                <tr>
+                  <td>Website Development</td>
+                  <td>Teleshpore.U</td>
+                  <td>75%</td>
+                </tr>
+                <tr>
+                  <td>ITPM</td>
+                  <td>Didier.I</td>
+                  <td>90%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="bg-strip bg-strip--media" id="mediaStrip">
+      <div class="bg-strip-inner">
+        <section>
+          <span class="badge">Task 2 – Media</span>
+          <h2>Media Elements</h2>
+          <div class="grid-2 reveal-stagger">
+
+            <figure class="reveal-left">
+              <img
+                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&q=80"
+                alt="A laptop screen showing lines of code"
+                loading="lazy"
+              />
+              <figcaption>💻 Code running on a developer's laptop</figcaption>
+            </figure>
+
+            <figure class="reveal-right">
+              <video controls width="100%" height="200"
+                poster="https://via.placeholder.com/600x200/161b22/f0a500?text=Video+Placeholder">
+                <source src="1- Introduction.mp4" type="video/mp4" />
+                Your browser does not support the video element.
+              </video>
+              <figcaption>🎬 Sample video element with controls</figcaption>
+            </figure>
+          </div>
+
+          <br />
+          <p class="reveal" style="margin-top:1rem;">
+            Visit the official HTML specification:
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">
+              MDN Web Docs – HTML Reference ↗
+            </a>
+          </p>
+        </section>
+      </div>
+    </div>
+
+    <div class="bg-strip bg-strip--interact" id="interactStrip">
+      <div class="bg-strip-inner">
+        <section>
+          <span class="badge">Task 5 – JavaScript Interactivity</span>
+          <h2>Interactive Features</h2>
+
+          <div class="grid-2 reveal-stagger">
+
+            <div class="card reveal">
+              <h3>🕐 Live Date &amp; Time</h3>
+              <div id="clock">Loading…</div>
+              <p style="color:var(--muted);font-size:0.85rem;margin:0;">
+                Updates every second via JavaScript
+              </p>
+            </div>
+
+            <div class="card reveal">
+              <h3>📝 Dynamic Text</h3>
+              <p id="dynamicText" style="color:var(--muted);">
+                Click the button to change this text.
+              </p>
+              <div class="toolbar">
+                <button onclick="changeText()">✏️ Change Text</button>
+              </div>
+            </div>
+
+            <div class="card reveal">
+              <h3>👁️ Show / Hide Section</h3>
+              <div class="toolbar">
+                <button id="toggleSection" onclick="toggleSection()">👁️ Show Section</button>
+              </div>
+              <div id="hiddenSection"
+                   style="display:none; margin-top:1rem; padding:1rem;
+                          background:var(--surface2); border-radius:8px;
+                          border:1px solid var(--border);">
+                <p style="margin:0; color:var(--accent);">
+                  🎉 This section was hidden and is now visible!
+                </p>
+              </div>
+            </div>
+
+            <div class="card reveal">
+              <h3>🎨 More Controls</h3>
+              <div class="toolbar">
+                <button onclick="showAlert()">🔔 Alert</button>
+                <button onclick="changeBg()" class="btn-outline">🌈 Cycle BG</button>
+                <button id="toggleMode" onclick="toggleMode()">☀️ Light Mode</button>
+              </div>
+            </div>
+
+          </div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 <span>King David Academy</span> · Web Development Practical ·
+      Built with <span>HTML5, CSS3 &amp; JavaScript</span>
+    </p>
+    <p style="margin-top:0.4rem;">
+      <a href="index.html">Home</a> &nbsp;|&nbsp;
+      <a href="contact.html">Contact</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

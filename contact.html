@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – My Web Development Practical</title>
+  <!-- Link external stylesheet (Task 3) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">King David <span>Academy</span></div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools ↗</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── MAIN ── -->
+  <main>
+
+    <!-- ── Parallax Hero (contact themed) ── -->
+    <div class="hero-banner hero-banner--contact" id="heroBanner">
+      <div class="hero-content">
+        <span class="badge">Task 4 – Contact Form</span>
+        <h1 id="mainTitle">Get In Touch</h1>
+        <p class="hero-sub">
+          Fill in the form below. JavaScript validates every field before submission.
+        </p>
+      </div>
+    </div>
+
+    <!-- ── Form Strip ── -->
+    <div class="bg-strip bg-strip--form" id="formStrip">
+      <div class="bg-strip-inner">
+        <section>
+          <div class="grid-2">
+            <!-- ── FORM (Task 4) ── -->
+            <div class="card reveal" style="grid-column: 1 / -1; max-width: 640px;">
+              <h2 style="margin-bottom:1.5rem;">Send a Message</h2>
+
+              <form id="contactForm" novalidate>
+
+                <!-- Full Name -->
+                <div class="form-group">
+                  <label for="fullName">Full Name</label>
+                  <input type="text" id="fullName" name="fullName"
+                    placeholder="e.g. Alex Mokoena" autocomplete="name" />
+                  <p class="form-error" id="nameError"></p>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email"
+                    placeholder="e.g. alex@example.com" autocomplete="email" />
+                  <p class="form-error" id="emailError"></p>
+                </div>
+
+                <!-- Message -->
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message"
+                    placeholder="Type your message here…"></textarea>
+                  <p class="form-error" id="messageError"></p>
+                </div>
+
+                <button type="submit">📨 Submit Message</button>
+              </form>
+
+              <!-- JS Alert areas -->
+              <div class="alert alert-success" id="successAlert"></div>
+              <div class="alert alert-error"   id="errorAlert"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ── Validation explanation ── -->
+    <section style="padding: 0 0 2rem;">
+      <span class="badge">How validation works</span>
+      <h2>JavaScript Validation Logic</h2>
+      <div class="grid-2 reveal-stagger">
+        <div class="card reveal-left">
+          <h3>✅ Checks performed</h3>
+          <ul>
+            <li>Full Name must not be empty</li>
+            <li>Email must not be empty</li>
+            <li>Email must contain <span class="highlight">@</span></li>
+            <li>Message must not be empty</li>
+          </ul>
+        </div>
+        <div class="card reveal-right">
+          <h3>💬 Alert messages</h3>
+          <ul>
+            <li><strong style="color:#3fb950;">Success</strong> – shown when all fields pass</li>
+            <li><strong style="color:#f85149;">Error</strong> – shown with field-level hints</li>
+            <li>Inline error text appears beneath each field</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="reveal" style="margin-top:1.5rem;">
+        ← <a href="index.html">Back to Home page</a>
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>
+      &copy; 2025 <span>King David Academy</span> · Web Development Practical ·
+      Built with <span>HTML5, CSS3 &amp; JavaScript</span>
+    </p>
+    <p style="margin-top:0.4rem;">
+      <a href="index.html">Home</a> &nbsp;|&nbsp;
+      <a href="contact.html">Contact</a>
+    </p>
+  </footer>
+
+  <!-- External JavaScript (Task 4 & 5) -->
+  <script src="script.js"></script>
+</body>
+</html>
